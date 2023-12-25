@@ -10,3 +10,4 @@
 0625. 🐛 fix: handle 500 error in quiz API
 0661. ✅ test: add integration test for /submit endpoint
 0030. 🐛 fix: fix null pointer exception on login
+0781. 🚀 perf: reduce image load time

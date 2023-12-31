@@ -12,3 +12,4 @@
 0030. 🐛 fix: fix null pointer exception on login
 0781. 🚀 perf: reduce image load time
 0622. 🎨 style: apply consistent indentation
+0409. 🚀 perf: lazy-load components

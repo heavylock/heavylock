@@ -17,3 +17,4 @@
 0678. ✨ feat: add user authentication
 0464. 🎨 style: remove trailing whitespace
 0697. ♻️ chore: bump dependencies
+0489. 🔧 refactor: organize models into subfolders

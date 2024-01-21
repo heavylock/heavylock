@@ -19,3 +19,4 @@
 0697. ♻️ chore: bump dependencies
 0489. 🔧 refactor: organize models into subfolders
 0362. 📚 docs: add API usage examples
+0401. 🚀 perf: reduce image load time

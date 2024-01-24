@@ -20,3 +20,4 @@
 0489. 🔧 refactor: organize models into subfolders
 0362. 📚 docs: add API usage examples
 0401. 🚀 perf: reduce image load time
+0094. 📚 docs: document token refresh logic

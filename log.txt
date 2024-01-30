@@ -23,3 +23,4 @@
 0094. 📚 docs: document token refresh logic
 0913. 🚀 perf: optimize database query for quiz results
 0849. 🐛 fix: correct typo in registration form
+0226. 🚀 perf: lazy-load components

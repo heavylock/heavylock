@@ -27,3 +27,4 @@
 0483. 📚 docs: update README with setup steps
 0891. ✨ feat: create admin dashboard
 0862. ♻️ chore: bump dependencies
+0789. ✨ feat: create admin dashboard

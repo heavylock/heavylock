@@ -33,3 +33,4 @@
 0632. 🎨 style: remove trailing whitespace
 0480. ♻️ chore: add GitHub actions badge
 0151. ✅ test: add unit test for quiz service
+0238. 🎨 style: apply consistent indentation

@@ -34,3 +34,4 @@
 0480. ♻️ chore: add GitHub actions badge
 0151. ✅ test: add unit test for quiz service
 0238. 🎨 style: apply consistent indentation
+0186. ✅ test: test user registration edge cases

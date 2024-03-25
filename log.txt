@@ -40,3 +40,4 @@
 0245. 🐛 fix: resolve issue with date parsing
 0179. 🔧 refactor: split large controller into smaller functions
 0022. 📚 docs: document token refresh logic
+0187. ✨ feat: support email verification

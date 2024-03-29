@@ -42,3 +42,4 @@
 0022. 📚 docs: document token refresh logic
 0187. ✨ feat: support email verification
 0425. 🔧 refactor: refactor quiz grading logic
+0378. 🐛 fix: prevent crash on empty input

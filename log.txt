@@ -46,3 +46,4 @@
 0250. 📚 docs: update README with setup steps
 0328. 🐛 fix: resolve issue with date parsing
 0476. 🚀 perf: reduce image load time
+0221. ✨ feat: add user authentication

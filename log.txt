@@ -51,3 +51,4 @@
 0431. 🎨 style: reformat files with black
 0198. 📚 docs: clarify environment setup
 0157. ✅ test: mock database connection in test suite
+0981. 🚀 perf: lazy-load components

@@ -69,3 +69,4 @@
 0541. 🐛 fix: correct typo in registration form
 0071. 🔧 refactor: refactor quiz grading logic
 0391. 🐛 fix: fix null pointer exception on login
+0117. ✅ test: increase coverage on auth module

@@ -73,3 +73,4 @@
 0825. 🔧 refactor: split large controller into smaller functions
 0726. ✨ feat: enable dark mode toggle
 0086. 🐛 fix: correct typo in registration form
+0023. 📚 docs: clarify environment setup

@@ -74,3 +74,4 @@
 0726. ✨ feat: enable dark mode toggle
 0086. 🐛 fix: correct typo in registration form
 0023. 📚 docs: clarify environment setup
+0759. 🔧 refactor: organize models into subfolders

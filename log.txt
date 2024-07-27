@@ -78,3 +78,4 @@
 0948. 🐛 fix: fix broken CSS in mobile view
 0269. ✅ test: test user registration edge cases
 0916. ♻️ chore: bump dependencies
+0487. 🎨 style: reformat files with black

@@ -79,3 +79,4 @@
 0269. ✅ test: test user registration edge cases
 0916. ♻️ chore: bump dependencies
 0487. 🎨 style: reformat files with black
+0969. ✨ feat: create admin dashboard

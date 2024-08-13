@@ -81,3 +81,4 @@
 0487. 🎨 style: reformat files with black
 0969. ✨ feat: create admin dashboard
 0380. 🐛 fix: fix null pointer exception on login
+0266. 🔧 refactor: remove redundant code blocks

@@ -82,3 +82,4 @@
 0969. ✨ feat: create admin dashboard
 0380. 🐛 fix: fix null pointer exception on login
 0266. 🔧 refactor: remove redundant code blocks
+0635. 🎨 style: apply consistent indentation

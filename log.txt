@@ -84,3 +84,4 @@
 0266. 🔧 refactor: remove redundant code blocks
 0635. 🎨 style: apply consistent indentation
 0172. 📚 docs: add API usage examples
+0491. 🚀 perf: lazy-load components

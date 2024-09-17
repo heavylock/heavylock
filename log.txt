@@ -88,3 +88,4 @@
 0978. 🐛 fix: prevent crash on empty input
 0337. 📚 docs: document token refresh logic
 0400. 🐛 fix: fix null pointer exception on login
+0297. 🎨 style: remove trailing whitespace

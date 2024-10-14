@@ -95,3 +95,4 @@
 0761. ✅ test: add unit test for quiz service
 0712. 🎨 style: apply consistent indentation
 0334. 🚀 perf: cache repeated calculations
+0507. 🔧 refactor: clean up auth middleware

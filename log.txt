@@ -100,3 +100,4 @@
 0061. ✨ feat: create admin dashboard
 0390. 🎨 style: standardize quote style
 0980. 🎨 style: reformat files with black
+0652. 🔧 refactor: organize models into subfolders

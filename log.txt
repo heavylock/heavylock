@@ -108,3 +108,4 @@
 0523. ♻️ chore: bump dependencies
 0225. 🚀 perf: reduce image load time
 0949. 📚 docs: write FAQ section
+0545. 🎨 style: standardize quote style

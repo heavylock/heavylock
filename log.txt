@@ -107,3 +107,4 @@
 0262. 🎨 style: remove trailing whitespace
 0523. ♻️ chore: bump dependencies
 0225. 🚀 perf: reduce image load time
+0949. 📚 docs: write FAQ section

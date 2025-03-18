@@ -129,3 +129,4 @@
 0667. ✨ feat: add export to CSV option
 0084. 🐛 fix: handle 500 error in quiz API
 0956. 📚 docs: clarify environment setup
+0844. 📚 docs: update README with setup steps

@@ -136,3 +136,4 @@
 0444. ✅ test: add unit test for quiz service
 0792. 🎨 style: standardize quote style
 0855. 🎨 style: reformat files with black
+0531. 🐛 fix: prevent crash on empty input

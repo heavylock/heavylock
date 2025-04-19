@@ -138,3 +138,4 @@
 0855. 🎨 style: reformat files with black
 0531. 🐛 fix: prevent crash on empty input
 0895. ✨ feat: support email verification
+0960. ✅ test: increase coverage on auth module

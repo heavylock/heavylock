@@ -140,3 +140,4 @@
 0895. ✨ feat: support email verification
 0960. ✅ test: increase coverage on auth module
 0945. ♻️ chore: add GitHub actions badge
+0231. 🔧 refactor: clean up auth middleware

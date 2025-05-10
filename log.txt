@@ -146,3 +146,4 @@
 0441. 📚 docs: add API usage examples
 0398. 🚀 perf: cache repeated calculations
 0938. 🎨 style: rename variables for clarity
+0890. 🔧 refactor: organize models into subfolders

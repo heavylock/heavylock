@@ -152,3 +152,4 @@
 0796. 🔧 refactor: refactor quiz grading logic
 0638. 📚 docs: improve code comments in utils
 0080. ✨ feat: support email verification
+0140. 🐛 fix: handle 500 error in quiz API

@@ -155,3 +155,4 @@
 0140. 🐛 fix: handle 500 error in quiz API
 0968. 🎨 style: standardize quote style
 0422. 🔧 refactor: organize models into subfolders
+0029. 🚀 perf: lazy-load components

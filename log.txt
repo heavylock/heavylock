@@ -161,3 +161,4 @@
 0125. ✅ test: add integration test for /submit endpoint
 0456. 🚀 perf: optimize database query for quiz results
 0553. 🐛 fix: correct typo in registration form
+0508. ✅ test: add unit test for quiz service

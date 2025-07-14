@@ -163,3 +163,4 @@
 0553. 🐛 fix: correct typo in registration form
 0508. ✅ test: add unit test for quiz service
 0837. 🚀 perf: cache repeated calculations
+0583. ✅ test: increase coverage on auth module

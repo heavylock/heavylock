@@ -176,3 +176,4 @@
 0407. 🚀 perf: cache repeated calculations
 0349. ✅ test: increase coverage on auth module
 0189. 📚 docs: clarify environment setup
+0732. ♻️ chore: add GitHub actions badge

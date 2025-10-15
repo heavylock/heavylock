@@ -184,3 +184,4 @@
 0477. 🐛 fix: fix broken CSS in mobile view
 0534. 🔧 refactor: split large controller into smaller functions
 0484. 🐛 fix: handle 500 error in quiz API
+0788. 📚 docs: add API usage examples

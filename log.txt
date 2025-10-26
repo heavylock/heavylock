@@ -188,3 +188,4 @@
 0104. 🎨 style: apply consistent indentation
 0886. ♻️ chore: clean up unused files
 0016. 🎨 style: apply consistent indentation
+0607. 🐛 fix: prevent crash on empty input

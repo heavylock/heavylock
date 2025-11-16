@@ -192,3 +192,4 @@
 0516. ✅ test: add unit test for quiz service
 0072. 🚀 perf: optimize database query for quiz results
 0611. ✅ test: test user registration edge cases
+0942. ✅ test: increase coverage on auth module

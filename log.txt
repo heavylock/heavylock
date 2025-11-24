@@ -193,3 +193,4 @@
 0072. 🚀 perf: optimize database query for quiz results
 0611. ✅ test: test user registration edge cases
 0942. ✅ test: increase coverage on auth module
+0848. 📚 docs: update README with setup steps

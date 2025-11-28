@@ -195,3 +195,4 @@
 0942. ✅ test: increase coverage on auth module
 0848. 📚 docs: update README with setup steps
 0003. ✅ test: increase coverage on auth module
+0991. ♻️ chore: clean up unused files

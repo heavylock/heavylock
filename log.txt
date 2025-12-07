@@ -197,3 +197,4 @@
 0003. ✅ test: increase coverage on auth module
 0991. ♻️ chore: clean up unused files
 0544. 🔧 refactor: organize models into subfolders
+0052. 🎨 style: standardize quote style
